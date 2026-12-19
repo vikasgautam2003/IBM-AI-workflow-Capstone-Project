@@ -4,5 +4,5 @@ matplotlib
 numpy >= 2.0
 pandas >= 2.2
 requests
-scikit-learn >= 1.9.1
+scikit-learn >= 1.10.0
 scipy
